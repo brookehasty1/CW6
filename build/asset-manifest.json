@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/CW6/static/css/main.bbc12a8f.css",
+    "main.js": "/CW6/static/js/main.0e80267b.js",
+    "index.html": "/CW6/index.html",
+    "main.bbc12a8f.css.map": "/CW6/static/css/main.bbc12a8f.css.map",
+    "main.0e80267b.js.map": "/CW6/static/js/main.0e80267b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bbc12a8f.css",
+    "static/js/main.0e80267b.js"
+  ]
+}
